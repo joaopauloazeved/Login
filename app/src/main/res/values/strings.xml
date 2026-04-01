@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Login</string>
+    <string name="Entrar_txt">Entrar</string>
+    <string name="Sair_txt">Sair</string>
+    <string name="Configuração_txt">Configuração</string>
+    <string name="Exit_txt">Exit</string>
+    <string name="Salvar_txt">Salvar</string>
+    <string name="Cancelar_txt">Cancelar</string>
+</resources>
